@@ -12,6 +12,7 @@ Single decision log for the project. Entries are append-only. A changed decision
 | P-06 | 2026-12-01 | Process | Pending Items are tracked inside `PROJECT_STATE.md`. | APPROVED |
 | P-07 | 2026-12-01 | Process | Curriculum (Section 06) is one section run in sub-parts under the Section 6 protocol, with extra rigor. | APPROVED |
 | P-08 | 2026-12-01 | Process | The user creates the Git repository after initialization. Every session starts from the latest git pull. The assistant delivers a zip of new or changed files at their correct paths, never code blocks or standalone files. | APPROVED |
+| P-09 | 2026-12-02 | Process | The repository is named `baby-and-me`. The placeholder name `offer-definition` is retired from the repository root label and the update-zip prefix. Prompt and protocol bumped to v2.1; no change to process, sequence or rules. | APPROVED |
 
 ## Product decisions
 

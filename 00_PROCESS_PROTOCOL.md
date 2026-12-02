@@ -1,8 +1,8 @@
 # Process Protocol — Pregnancy-to-Motherhood Offer Definition
 
-**Version:** 2.0
+**Version:** 2.1
 **Date initialized:** 2026-12-02
-**Source:** Sections 1 to 12 of `PRODUCT_DEFINITION_PROMPT.md` v2.0, copied unchanged. The process architecture is pre-approved by the user (see `DECISION_LOG.md`, P-01).
+**Source:** Sections 1 to 12 of `PRODUCT_DEFINITION_PROMPT.md` v2.1, copied unchanged. The process architecture is pre-approved by the user (see `DECISION_LOG.md`, P-01). v2.1 only renames the repository from the placeholder `offer-definition` to `baby-and-me` (P-09).
 **Authority:** If this file and `PRODUCT_DEFINITION_PROMPT.md` ever disagree, stop and report the conflict to the user rather than choosing between them.
 
 Section numbers below are the protocol's own numbering (Sections 1 to 12 of the prompt). They are distinct from the programme section numbers 01 to 12, which are written with a leading zero.
@@ -270,7 +270,7 @@ Git is the authoritative version-history mechanism. The user creates and owns th
 
 ### Directory structure
 
-- offer-definition/ (repository root)
+- baby-and-me/ (repository root)
     - .git/
     - AI_HANDOVER.md
     - PROJECT_STATE.md
@@ -385,7 +385,7 @@ All deliverables come as a single ZIP file. Never paste a project file into the 
 
 - The zip contains only the files that are new or changed in the session, and nothing else.
 - Files sit at their correct paths relative to the repository root, so the user can unzip straight into the repo root. No wrapper folder.
-- The zip is named `offer-definition_update_YYYY-MM-DD_<short-label>.zip`, with a sequence number added if more than one is delivered on the same day.
+- The zip is named `baby-and-me_update_YYYY-MM-DD_<short-label>.zip`, with a sequence number added if more than one is delivered on the same day.
 - Alongside the zip, the chat reply states: a list of the files in it, what changed in each, a suggested commit message, and the exact Git commands as plain lines of text.
 - If you cannot create a zip in your environment, say so plainly and ask the user how they want to proceed. Do not fall back silently to pasted files.
 - Present a package for review before it is treated as final. The user commits it, you do not.

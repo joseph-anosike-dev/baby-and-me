@@ -1,8 +1,8 @@
 # Project: Pregnancy-to-Motherhood Offer Definition
 
-**Prompt version:** 2.0
-**Revised:** 2026-12-01
-**Supersedes:** product_definition_prompt.md (v1)
+**Prompt version:** 2.1
+**Revised:** 2026-12-02
+**Supersedes:** v2.0 (and product_definition_prompt.md v1)
 **Status of process architecture:** PRE-APPROVED by the user (see Section 13). Do not ask the user to re-approve it.
 
 ---
@@ -274,7 +274,7 @@ Git is the authoritative version-history mechanism. The user creates and owns th
 
 ### Directory structure
 
-- offer-definition/ (repository root)
+- baby-and-me/ (repository root)
     - .git/
     - AI_HANDOVER.md
     - PROJECT_STATE.md
@@ -389,7 +389,7 @@ All deliverables come as a single ZIP file. Never paste a project file into the 
 
 - The zip contains only the files that are new or changed in the session, and nothing else.
 - Files sit at their correct paths relative to the repository root, so the user can unzip straight into the repo root. No wrapper folder.
-- The zip is named `offer-definition_update_YYYY-MM-DD_<short-label>.zip`, with a sequence number added if more than one is delivered on the same day.
+- The zip is named `baby-and-me_update_YYYY-MM-DD_<short-label>.zip`, with a sequence number added if more than one is delivered on the same day.
 - Alongside the zip, the chat reply states: a list of the files in it, what changed in each, a suggested commit message, and the exact Git commands as plain lines of text.
 - If you cannot create a zip in your environment, say so plainly and ask the user how they want to proceed. Do not fall back silently to pasted files.
 - Present a package for review before it is treated as final. The user commits it, you do not.
@@ -453,3 +453,4 @@ Ask only one question per turn.
 
 - v1: original prompt.
 - v2.0 (2026-12-01): consolidated file naming; moved boundaries earlier as new Section 04 and folded operational limits into Section 11; settled the clinical review model in Section 05; added the Legal Register and its gates; added the Pending Items list; split Curriculum into governed sub-parts; replaced the Git and delivery workflow with the zip-based session cycle; made the process architecture pre-approved.
+- v2.1 (2026-12-02): repository and update-zip prefix renamed from the placeholder `offer-definition` to `baby-and-me`. No change to process, sequence or rules.

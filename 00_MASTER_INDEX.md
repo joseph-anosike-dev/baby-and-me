@@ -8,7 +8,7 @@ Tracks every section and sub-part. Only FINALIZED rows are decisions; everything
 
 | # | Section | File | Status | Version | Approved | Depends on | Outstanding issues | Approved change requests |
 |---|---------|------|--------|---------|----------|------------|--------------------|--------------------------|
-| 01 | Customer Definition | `sections/01_customer_definition.md` | NOT STARTED | – | – | none | – | none |
+| 01 | Customer Definition | `sections/01_customer_definition.md` | IN PROGRESS (Discovery) | – | – | none | – | none |
 | 02 | Customer Transformation | `sections/02_customer_transformation.md` | NOT STARTED | – | – | 01 | – | none |
 | 03 | Offer Scope | `sections/03_offer_scope.md` | NOT STARTED | – | – | 01, 02 | – | none |
 | 04 | Clinical and Scope Boundaries | `sections/04_clinical_and_scope_boundaries.md` | NOT STARTED | – | – | 01, 02, 03, Gate G1 | – | none |
