@@ -13,7 +13,19 @@ Single decision log for the project. Entries are append-only. A changed decision
 | P-07 | 2026-12-01 | Process | Curriculum (Section 06) is one section run in sub-parts under the Section 6 protocol, with extra rigor. | APPROVED |
 | P-08 | 2026-12-01 | Process | The user creates the Git repository after initialization. Every session starts from the latest git pull. The assistant delivers a zip of new or changed files at their correct paths, never code blocks or standalone files. | APPROVED |
 | P-09 | 2026-12-02 | Process | The repository is named `baby-and-me`. The placeholder name `offer-definition` is retired from the repository root label and the update-zip prefix. Prompt and protocol bumped to v2.1; no change to process, sequence or rules. | APPROVED |
+| P-10 | 2026-12-02 | Process | Be concise at all times: no fluff, and never omit important details. | APPROVED |
 
 ## Product decisions
 
-None yet. No section has started.
+| ID | Date | Section | Decision | Status |
+|----|------|---------|----------|--------|
+| D-01 | 2026-12-02 | 01 | Customer: a first-time mother, about 23 to 35, in Nigeria. First-timers are the marketing focus. | APPROVED |
+| D-02 | 2026-12-02 | 01 | Any mother may use the programme, including high-risk pregnancies. No exclusions by customer characteristic. Relationship status is not a criterion. | APPROVED |
+| D-03 | 2026-12-02 | 01 | Access must be paid for by the mother or anyone on her behalf. No other filter. | APPROVED |
+| D-04 | 2026-12-02 | 01 | Launch market: Nigerian women in cities with internet and power. Expanded phase: Nigerian women abroad. | APPROVED |
+| D-05 | 2026-12-02 | 01 | Fully remote delivery: online education, community and remote professional support. No physical services at launch. | APPROVED |
+| D-06 | 2026-12-02 | 01 | Stages: second trimester, third trimester, neonate course, first-3-months course, then support materials to the first birthday. Months 0 to 3 of pregnancy are not a priority. | APPROVED |
+| D-07 | 2026-12-02 | 01 | Trimester line at week 28 (about the start of month 7). | APPROVED |
+| D-08 | 2026-12-02 | 01 | One fixed premium, paid once. Access to all content, with advice on what fits her stage. Access runs until the baby's first birthday. | APPROVED |
+| D-09 | 2026-12-02 | 01 | English only. | APPROVED |
+| D-10 | 2026-12-02 | 01 | Purchase timing varies by course and is learned from live data after launch. | APPROVED |

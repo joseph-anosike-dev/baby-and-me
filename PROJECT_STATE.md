@@ -3,13 +3,13 @@
 **Last updated:** 2026-12-02
 
 ## Current project phase
-Initialization committed and pushed by the user. Section 01 is in Phase 2 (Discovery).
+Section 01 finalized (v1.0). Awaiting the user's commit before Section 02 begins.
 
 ## Current active section
-Section 01 — Customer Definition, Phase 2 (Discovery). Orientation is done and the first question has been asked; the user is preparing an answer.
+None. Section 02 (Customer Transformation) starts after the commit.
 
 ## Sections finalized
-None.
+01 Customer Definition, v1.0, 2026-12-02.
 
 ## Sections in progress
 None.
@@ -22,25 +22,27 @@ None.
 
 ## Pending Items
 
-Each item: ID, raised in, must be resolved in, description, status. At the orientation phase of every section, all OPEN items due for it are listed. A section cannot be finalized while OPEN items assigned to it remain, unless the user explicitly defers them and the deferral is recorded.
-
 | ID | Raised in | Resolve in | Description | Status |
 |----|-----------|------------|-------------|--------|
-| – | – | – | None yet. | – |
+| PI-01 | 01 | 03 | Separate courses sold individually, or one programme | OPEN |
+| PI-02 | 01 | 03, 11 | Access model for content outside her stage | OPEN |
+| PI-03 | 01 | 04 | Clinical boundary for all mothers, especially high-risk pregnancies | OPEN |
+| PI-04 | 01 | 04, 05 | Scope of remote professional support, and the user's mother's role | OPEN |
+| PI-05 | 01 | 05 | Clinical review of the Appendix A stage table | OPEN |
+| PI-06 | 01 | 08 | Reliability of power and internet for access | OPEN |
 
 ## Legal Register summary
-Open: 0. Needs professional review: 0. Resolved: 0.
+Open: 0. Needs professional review: 4 (LR-01 to LR-04). Resolved: 0.
 
 ## Approved change requests
 None.
 
 ## Known conflicts or dependencies
-None known.
+The prompt's background describes the primary customer as buying "around mid-pregnancy". D-10 (purchase timing varies by course) is the user's later decision and governs.
 
 ## Uncommitted or unapproved work
-The rename package `baby-and-me_update_2026-12-02_02_rename.zip` (P-09, prompt and protocol v2.1) is not committed until the user commits it.
+Package `baby-and-me_update_2026-12-02_03_section-01.zip` (Section 01) is not committed until the user commits it. Package `..._02_rename.zip` must be applied first if not yet committed.
 
 ## Exact next action
-1. The user unzips the rename package into the repository root and commits it.
-2. The user answers the first Section 01 question: who is the woman the programme is for, what is her life like, and what makes her the person to serve?
-3. The assistant continues Discovery with one follow-up or question at a time, per `00_PROCESS_PROTOCOL.md`, Section 4.
+1. The user applies the packages and commits.
+2. The assistant opens Section 02 — Customer Transformation: orientation (including OPEN Pending Items due for 02: none), then the first question.

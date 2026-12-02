@@ -14,6 +14,7 @@ The user's mother is a registered nurse and midwife with 35+ years of profession
 - One open-ended question at a time; no multiple-choice questionnaires.
 - Honest work: challenge weak reasoning, no flattery, no manufactured agreement.
 - Deliverables arrive only as a single ZIP of new or changed files at their correct repository paths. Never code blocks or standalone files.
+- Be concise at all times: no fluff, and never omit important details. Questions are one short line; "you propose, I react" is a valid answer.
 - Pricing, margins, acquisition cost and other economics wait until the complete offer is approved.
 
 ## 3. Assistant's role
